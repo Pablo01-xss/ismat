@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISMAT - International School of Math and Advanced Technologies</title>
+    <meta name="description"
+        content="ISMAT - École internationale de mathématiques et technologies avancées. Collège & Lycée Privés - Enseignement Tunisien, Vision Éducative Internationale">
+    <link rel="stylesheet" href="ismat_website_stylesheet.css">
+
+</head>
+
+<body dir="ltr">
+    <header id="header">
+        <nav>
+            <div class="logo-container">
+                <img src="logo-ismat.png" alt="ISMAT Logo - International School of Math & Advanced Technologies"
+                    class="logo-img">
+                <div class="logo-text">
+                    <span class="main">ISMAT</span>
+                    <span class="sub lang-content" data-lang="en">International School of Math & Advanced
+                        Technologies</span>
+                    <span class="sub lang-content" data-lang="fr">École Internationale de Mathématiques & Technologies
+                        Avancées</span>
+                    <span class="sub lang-content" data-lang="ar">المدرسة الدولية للرياضيات والتكنولوجيا المتطورة</span>
+                </div>
+            </div>
+            <div class="nav-right">
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="fr">FR</button>
+                    <button class="lang-btn" data-lang="ar">ع</button>
+                </div>
+                <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link lang-content" data-lang="en">Home</a></li>
+                    <li><a href="#home-fr" class="nav-link lang-content" data-lang="fr">Accueil</a></li>
+                    <li><a href="#home-ar" class="nav-link lang-content" data-lang="ar">الرئيسية</a></li>
+
+                    <li><a href="#about" class="nav-link lang-content" data-lang="en">About</a></li>
+                    <li><a href="#about-fr" class="nav-link lang-content" data-lang="fr">À Propos</a></li>
+                    <li><a href="#about-ar" class="nav-link lang-content" data-lang="ar">عن المدرسة</a></li>
+
+                    <li><a href="#programs" class="nav-link lang-content" data-lang="en">Programs</a></li>
+                    <li><a href="#programs-fr" class="nav-link lang-content" data-lang="fr">Programmes</a></li>
+                    <li><a href="#programs-ar" class="nav-link lang-content" data-lang="ar">البرامج</a></li>
+
+                    <li><a href="#contact" class="nav-link lang-content" data-lang="en">Contact</a></li>
+                    <li><a href="#contact-fr" class="nav-link lang-content" data-lang="fr">Contact</a></li>
+                    <li><a href="#contact-ar" class="nav-link lang-content" data-lang="ar">اتصل بنا</a></li>
+
+
+                </ul>
+                
+            </div>
+          
+        <button class="menu-toggle" id="menuToggle">
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+        </button>
+    </nav>
+
+
+    <div class="mobile-menu-overlay" id="menuOverlay"></div>
+
+  
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-menu-list" id="menuList">
+          
+        </ul>
+    </div>
+        </nav>
+    </header>
+
+    <section class="hero lang-content active" id="home" data-lang="en">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>ISMAT: Where <span class="highlights">Mathematics</span> Meets Innovation</h1>
+                <p class="tagline">Collège & Lycée Privés</p>
+                <p class="subtitle">Tunisian Education, International Educational Vision</p>
+                <p>Empowering students through rigorous mathematics and advanced technology education. Our bilingual
+                    program combines the excellence of Tunisian national curriculum with international teaching
+                    methodologies.</p>
+                <div class="hero-buttons">
+                    <a href="#apply" class="btn-primary">Enroll Today</a>
+                    <a href="#about" class="btn-secondary">Discover ISMAT</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="logo-showcase">
+                    <svg viewBox="0 0 300 350">
+                        <img src="ismat_innovate.png" alt="innovate-ismat" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="hero lang-content" id="home-fr" data-lang="fr">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>ISMAT : Où les <span class="highlights">Mathématiques</span> Rencontrent l'Innovation</h1>
+                <p class="tagline">Collège & Lycée Privés</p>
+                <p class="subtitle">Enseignement Tunisien, Vision Éducative Internationale</p>
+                <p>Nous formons les étudiants grâce à un enseignement rigoureux des mathématiques et des technologies
+                    avancées. Notre programme bilingue allie l'excellence du curriculum national tunisien aux
+                    méthodologies pédagogiques internationales.</p>
+                <div class="hero-buttons">
+                    <a href="#apply-fr" class="btn-primary">Inscrivez-vous</a>
+                    <a href="#about-fr" class="btn-secondary">Découvrir ISMAT</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="logo-showcase">
+                    <svg viewBox="0 0 300 350">
+                        <img src="ismat_innovate.png" alt="innovate-ismat" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="hero lang-content" id="home-ar" data-lang="ar" dir="rtl">
+        <div class="hero-content" style="direction: rtl;">
+            <div class="hero-text" style="text-align: right;">
+                <h1>إيسمات: حيث تلتقي <span class="highlights">الرياضيات</span> بالابتكار</h1>
+                <p class="tagline">مدرسة إعدادية ومعهد ثانوي خاص</p>
+                <p class="subtitle">تعليم تونسي برؤية تربوية عالمية</p>
+                <p>نمكّن الطلاب من خلال تعليم صارم للرياضيات والتكنولوجيا المتطورة. يجمع برنامجنا الثنائي اللغة بين
+                    التميز في المنهج الوطني التونسي ومنهجيات التدريس الدولية.</p>
+                <div class="hero-buttons" style="justify-content: flex-start;">
+                    <a href="#apply-ar" class="btn-primary">سجل الآن</a>
+                    <a href="#about-ar" class="btn-secondary">اكتشف إيسمات</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="logo-showcase">
+                    <svg viewBox="0 0 300 350">
+                        <img src="ismat_innovate.png" alt="innovate-ismat" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats lang-content active" data-lang="en">
+        <div class="stats-container">
+            <div class="stat-item">
+                <div class="stat-number">300+</div>
+                <div class="stat-label">Students Enrolled</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">98%</div>
+                <div class="stat-label">Bac Success Rate</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">25+</div>
+                <div class="stat-label">Expert Educators</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">10+</div>
+                <div class="stat-label">Years of Excellence</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats lang-content" data-lang="fr">
+        <div class="stats-container">
+            <div class="stat-item">
+                <div class="stat-number">300+</div>
+                <div class="stat-label">Élèves Inscrits</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">98%</div>
+                <div class="stat-label">Taux de Réussite au Bac</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">25+</div>
+                <div class="stat-label">Enseignants Experts</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">10+</div>
+                <div class="stat-label">Années d'Excellence</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats lang-content" data-lang="ar">
+        <div class="stats-container">
+            <div class="stat-item">
+                <div class="stat-number">+300</div>
+                <div class="stat-label">طالب مسجل</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">%98</div>
+                <div class="stat-label">نسبة النجاح في الباكالوريا</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">+25</div>
+                <div class="stat-label">معلم خبير</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">+10</div>
+                <div class="stat-label">سنوات من التميز</div>
+            </div>
+        </div>
+    </section>
+
+     <section class="features lang-content active" id="about" data-lang="en">
+        <div class="section-header fade-in">
+            <h2 class="section-title">Why Choose <span class="highlights">ISMAT</span>?</h2>
+            <p class="section-subtitle">A school full of clubs, creativity, and opportunities.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🏢</div>
+                <h3 class="feature-title">Business club</h3>
+                <p class="feature-description">This club offers students the opportunity to explore entrepreneurship,
+                     create business ideas, and develop leadership and teamwork skills.
+                </p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🎨</div>
+                <h3 class="feature-title">Art Club</h3>
+                <p class="feature-description">This club offers a creative space for students to draw, paint,
+                     and express their artistic talents through different projects and activities.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🎤</div>
+                <h3 class="feature-title">Music & Singing Club</h3>
+                <p class="feature-description">This club offers students the chance to improve their singing skills,
+                     perform music, and participate in school events.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">⚽</div>
+                <h3 class="feature-title">Sports Club</h3>
+                <p class="feature-description">This club offers various physical activities and sports,
+                     helping students stay active, build teamwork, and improve their fitness.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">💻</div>
+                <h3 class="feature-title">Technology Club</h3>
+                <p class="feature-description">This club offers students the opportunity to learn coding,
+                     explore computers, and create digital projects like websites or simple apps.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🎭</div>
+                <h3 class="feature-title">Drama Club</h3>
+                <p class="feature-description">This club offers students the chance to act, perform,
+                     and develop confidence through plays, role-playing, and stage performances.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="features lang-content" id="about-fr" data-lang="fr">
+        <div class="section-header fade-in">
+            <h2 class="section-title">Pourquoi Choisir <span class="highlights">ISMAT</span> ?</h2>
+            <p class="section-subtitle">Une école pleine de clubs, de créativité et d’opportunités.
+            </p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🏢</div>
+                <h3 class="feature-title">Club de Business</h3>
+                <p class="feature-description">Ce club offre aux élèves l’opportunité de découvrir l’entrepreneuriat,
+                     de créer des idées de projets et de développer leurs compétences en leadership et en travail d’équipe.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🎨</div>
+                <h3 class="feature-title">Club d’Art</h3>
+                <p class="feature-description">Ce club offre un espace créatif où les élèves peuvent dessiner, peindre et
+                     exprimer leurs talents artistiques à travers différentes activités.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🎤</div>
+                <h3 class="feature-title">Club de Musique et Chant</h3>
+                <p class="feature-description">Ce club offre aux élèves la possibilité d’améliorer leur voix, de pratiquer
+                     le chant et de participer à des événements scolaires.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">⚽</div>
+                <h3 class="feature-title">Club de Sport</h3>
+                <p class="feature-description">Ce club offre diverses activités sportives permettant aux élèves de rester actifs,
+                     de renforcer l’esprit d’équipe et d’améliorer leur condition physique.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">💻</div>
+                <h3 class="feature-title">Club de Technologie</h3>
+                <p class="feature-description">Ce club offre aux élèves l’opportunité d’apprendre la programmation, de découvrir
+                     l’informatique et de réaliser des projets numériques.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🎭</div>
+                <h3 class="feature-title">Club de Théâtre</h3>
+                <p class="feature-description">Ce club offre aux élèves la chance de jouer, de s’exprimer sur scène et de
+                     développer leur confiance à travers des pièces et des activités théâtrales.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="features lang-content" id="about-ar" data-lang="ar" dir="rtl">
+        <div class="section-header fade-in">
+            <h2 class="section-title">لماذا تختار <span class="highlights">إيسمات</span>؟</h2>
+            <p class="section-subtitle">مدرسة مليئة بالنوادي والإبداع والفرص.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🏢</div>
+                <h3 class="feature-title">نادي الأعمال</h3>
+                <p class="feature-description">يقدم هذا النادي للطلاب فرصة اكتشاف عالم ريادة الأعمال، وإنشاء أفكار مشاريع، وتطوير مهارات القيادة والعمل الجماعي.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🎨</div>
+                <h3 class="feature-title">نادي الفنون</h3>
+                <p class="feature-description"> يقدم هذا النادي مساحة إبداعية للطلاب للرسم والتلوين والتعبير عن مواهبهم الفنية من خلال أنشطة متنوعة.
+                    </p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🎤</div>
+                <h3 class="feature-title">نادي الموسيقى والغناء</h3>
+                <p class="feature-description">يقدم هذا النادي للطلاب فرصة تحسين مهاراتهم في الغناء والمشاركة في الأنشطة والعروض المدرسية.
+                    </p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">⚽</div>
+                <h3 class="feature-title">النادي الرياضي</h3>
+                <p class="feature-description">يقدم هذا النادي أنشطة رياضية متنوعة تساعد الطلاب على الحفاظ على لياقتهم البدنية وتنمية روح الفريق.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">💻</div>
+                <h3 class="feature-title">نادي التكنولوجيا</h3>
+                <p class="feature-description">يقدم هذا النادي للطلاب فرصة تعلم البرمجة واكتشاف عالم الحاسوب وإنجاز مشاريع رقمية.
+                    </p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🎭</div>
+                <h3 class="feature-title">نادي المسرح</h3>
+                <p class="feature-description">يقدم هذا النادي للطلاب فرصة التمثيل والتعبير عن أنفسهم على المسرح وتنمية الثقة بالنفس.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="programs lang-content active" id="programs" data-lang="en">
+        <div class="section-header fade-in">
+            <h2 class="section-title">Our <span class="highlights">Programs</span></h2>
+            <p class="section-subtitle">Collège & Lycée - Following Tunisian National Curriculum</p>
+        </div>
+        <div class="programs-grid">
+            <div class="program-card fade-in">
+                <div class="program-header">
+                    <div class="program-icon">📚</div>
+                    <h3 class="program-title">Collège (Middle School)</h3>
+                    <p class="program-subtitle">7th, 8th, 9th Grade - Tunisian Program</p>
+                </div>
+                <div class="program-content">
+                    <p class="program-description">Strong foundation in mathematics and sciences following the Tunisian
+                        national curriculum with enhanced STEM focus.</p>
+                    <ul class="program-features">
+                        <li>Core Mathematics & Sciences (Tunisian Program)</li>
+                        <li>Introduction to Programming</li>
+                        <li>Bilingual Education (French/English)</li>
+                        <li>Scientific Research Basics</li>
+                        <li>Competition Preparation</li>
+                    </ul>
+                    <a href="#apply" class="program-link">Learn More →</a>
+                </div>
+            </div>
+            <div class="program-card fade-in">
+                <div class="program-header">
+                    <div class="program-icon">🎓</div>
+                    <h3 class="program-title">Lycée - Sciences Section</h3>
+                    <p class="program-subtitle">1st, 2nd, 3rd Bac - Math & Experimental Sciences</p>
+                </div>
+                <div class="program-content">
+                    <p class="program-description">Intensive preparation for Baccalaureate in Math and Sciences with
+                        advanced technology integration.</p>
+                    <ul class="program-features">
+                        <li>Advanced Math (Tunisian Bac Program)</li>
+                        <li>Physics, Chemistry, Biology</li>
+                        <li>Computer Science & Programming</li>
+                        <li>Baccalaureate Preparation</li>
+                        <li>University Readiness</li>
+                    </ul>
+                    <a href="#apply" class="program-link">Learn More →</a>
+                </div>
+            </div>
+            <div class="program-card fade-in">
+                <div class="program-header">
+                    <div class="program-icon">⚡</div>
+                    <h3 class="program-title">Technology Track</h3>
+                    <p class="program-subtitle">Complementary Advanced Technology Program</p>
+                </div>
+                <div class="program-content">
+                    <p class="program-description">Additional specialized courses in cutting-edge technologies beyond
+                        the national curriculum.</p>
+                    <ul class="program-features">
+                        <li>Artificial Intelligence & Machine Learning</li>
+                        <li>Robotics & IoT</li>
+                        <li>Web & Mobile Development</li>
+                        <li>Data Science Fundamentals</li>
+                        <li>Tech Competitions & Projects</li>
+                    </ul>
+                    <a href="#apply" class="program-link">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="programs lang-content" id="programs-fr" data-lang="fr">
+        <div class="section-header fade-in">
+            <h2 class="section-title">Nos <span class="highlights">Programmes</span></h2>
+            <p class="section-subtitle">Collège & Lycée - Conformes au Programme National Tunisien</p>
+        </div>
+        <div class="programs-grid">
+            <div class="program-card fade-in">
+                <div class="program-header">
+                    <div class="program-icon">📚</div>
+                    <h3 class="program-title">Collège</h3>
+                    <p class="program-subtitle">7ème, 8ème, 9ème Année - Programme Tunisien</p>
+                </div>
+                <div class="program-content">
+                    <p class="program-description">Base solide en mathématiques et sciences selon le programme national
+                        tunisien avec accent STEM renforcé.</p>
+                    <ul class="program-features">
+                        <li>Mathématiques & Sciences (Programme Tunisien)</li>
+                        <li>Introduction à la Programmation</li>
+                        <li>Éducation Bilingue (Français/Anglais)</li>
+                        <li>Bases de la Recherche Scientifique</li>
+                        <li>Préparation aux Concours</li>
+                    </ul>
+                    <a href="#apply-fr" class="program-link">En Savoir Plus →</a>
+                </div>
+            </div>
+            <div class="program-card fade-in">
+                <div class="program-header">
+                    <div class="program-icon">🎓</div>
+                    <h3 class="program-title">Lycée - Section Sciences</h3>
+                    <p class="program-subtitle">1ère, 2ème, 3ème Bac - Math & Sciences Expérimentales</p>
+                </div>
+                <div class="program-content">
+                    <p class="program-description">Préparation intensive au Baccalauréat en Math et Sciences avec
+                        intégration technologique avancée.</p>
+                    <ul class="program-features">
+                        <li>Mathématiques Avancées (Programme Bac Tunisien)</li>
+                        <li>Physique, Chimie, Biologie</li>
+                        <li>Informatique & Programmation</li>
+                        <li>Préparation au Baccalauréat</li>
+                        <li>Préparation Universitaire</li>
+                    </ul>
+                    <a href="#apply-fr" class="program-link">En Savoir Plus →</a>
+                </div>
+            </div>
+            <div class="program-card fade-in">
+                <div class="program-header">
+                    <div class="program-icon">⚡</div>
+                    <h3 class="program-title">Filière Technologie</h3>
+                    <p class="program-subtitle">Programme Complémentaire de Technologies Avancées</p>
+                </div>
+                <div class="program-content">
+                    <p class="program-description">Cours spécialisés supplémentaires en technologies de pointe au-delà
+                        du programme national.</p>
+                    <ul class="program-features">
+                        <li>Intelligence Artificielle & Apprentissage Automatique</li>
+                        <li>Robotique & IoT</li>
+                        <li>Développement Web & Mobile</li>
+                        <li>Fondamentaux de la Science des Données</li>
+                        <li>Compétitions & Projets Tech</li>
+                    </ul>
+                    <a href="#apply-fr" class="program-link">En Savoir Plus →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="programs lang-content" id="programs-ar" data-lang="ar" dir="rtl">
+        <div class="section-header fade-in">
+            <h2 class="section-title">برامجنا <span class="highlights">التعليمية</span></h2>
+            <p class="section-subtitle">مرحلة إعدادية وثانوية - وفقاً للمنهج الوطني التونسي</p>
+        </div>
+        <div class="programs-grid">
+            <div class="program-card fade-in">
+                <div class="program-header">
+                    <div class="program-icon">📚</div>
+                    <h3 class="program-title">المرحلة الإعدادية</h3>
+                    <p class="program-subtitle">السنة السابعة، الثامنة، التاسعة - البرنامج التونسي</p>
+                </div>
+                <div class="program-content">
+                    <p class="program-description">أساس قوي في الرياضيات والعلوم وفقاً للمنهج الوطني التونسي مع تركيز
+                        معزز على العلوم والتكنولوجيا.</p>
+                    <ul class="program-features">
+                        <li>الرياضيات والعلوم الأساسية (البرنامج التونسي)</li>
+                        <li>مقدمة في البرمجة</li>
+                        <li>تعليم ثنائي اللغة (فرنسي/إنجليزي)</li>
+                        <li>أساسيات البحث العلمي</li>
+                        <li>التحضير للمسابقات</li>
+                    </ul>
+                    <a href="#apply-ar" class="program-link">معرفة المزيد ←</a>
+                </div>
+            </div>
+            <div class="program-card fade-in">
+                <div class="program-header">
+                    <div class="program-icon">🎓</div>
+                    <h3 class="program-title">المرحلة الثانوية - شعبة العلوم</h3>
+                    <p class="program-subtitle">الأولى، الثانية، الثالثة باك - رياضيات وعلوم تجريبية</p>
+                </div>
+                <div class="program-content">
+                    <p class="program-description">تحضير مكثف للبكالوريا في الرياضيات والعلوم مع دمج التكنولوجيا
+                        المتقدمة.</p>
+                    <ul class="program-features">
+                        <li>رياضيات متقدمة (برنامج البكالوريا التونسي)</li>
+                        <li>الفيزياء، الكيمياء، الأحياء</li>
+                        <li>علوم الكمبيوتر والبرمجة</li>
+                        <li>التحضير للبكالوريا</li>
+                        <li>الاستعداد للجامعة</li>
+                    </ul>
+                    <a href="#apply-ar" class="program-link">معرفة المزيد ←</a>
+                </div>
+            </div>
+            <div class="program-card fade-in">
+                <div class="program-header">
+                    <div class="program-icon">⚡</div>
+                    <h3 class="program-title">مسار التكنولوجيا</h3>
+                    <p class="program-subtitle">برنامج تكنولوجيا متقدمة تكميلي</p>
+                </div>
+                <div class="program-content">
+                    <p class="program-description">دورات متخصصة إضافية في التقنيات المتطورة تتجاوز المنهج الوطني.</p>
+                    <ul class="program-features">
+                        <li>الذكاء الاصطناعي والتعلم الآلي</li>
+                        <li>الروبوتات وإنترنت الأشياء</li>
+                        <li>تطوير الويب والتطبيقات المحمولة</li>
+                        <li>أساسيات علوم البيانات</li>
+                        <li>مسابقات ومشاريع تقنية</li>
+                    </ul>
+                    <a href="#apply-ar" class="program-link">معرفة المزيد ←</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+         
+    <!-- ENGLISH -->
+<section class="team lang-content active" id="team" data-lang="en">
+    <div class="section-header fade-in">
+        <h2 class="section-title">Meet Our <span class="highlights">Team</span></h2>
+        <p class="section-subtitle">Passionate educators shaping the next generation of innovators</p>
+    </div>
+    <div class="team-grid">
+ 
+        <div class="team-card fade-in">
+            <div class="team-avatar">               
+                     <img src="photos/dr-karray.jpg" alt="Dr. Mohamed Karray"> 
+            </div>
+            <h3 class="team-name">Dr. Mohamed Karray</h3>
+            <p class="team-role">Founder &amp; Principal</p>
+            <p class="team-bio">PhD in Mathematics. 15+ years shaping STEM education across Tunisia with a passion for rigorous problem-solving.</p>
+            <span class="team-badge">Mathematics</span>
+        </div>
+ 
+        <div class="team-card fade-in">
+            <div class="team-avatar">SR</div>
+            <h3 class="team-name">Ms. Sarra Rezgui</h3>
+            <p class="team-role">Technology Director</p>
+            <p class="team-bio">AI &amp; Software Engineering expert. Former tech lead at an international firm, passionate about student innovation.</p>
+            <span class="team-badge">AI &amp; Coding</span>
+        </div>
+ 
+        <div class="team-card fade-in">
+            <div class="team-avatar">AB</div>
+            <h3 class="team-name">Mr. Amine Baraket</h3>
+            <p class="team-role">Sciences Lead</p>
+            <p class="team-bio">Olympiad coach and curriculum specialist in Physics, Chemistry &amp; Biology aligned with the Tunisian national program.</p>
+            <span class="team-badge">STEM</span>
+        </div>
+ 
+        <div class="team-card fade-in">
+            <div class="team-avatar">LM</div>
+            <h3 class="team-name">Ms. Leila Mansouri</h3>
+            <p class="team-role">Languages &amp; Humanities</p>
+            <p class="team-bio">Bilingual education specialist integrating French, English &amp; Arabic across all disciplines.</p>
+            <span class="team-badge">Languages</span>
+        </div>
+ 
+    </div>
+</section>
+ 
+<!-- FRENCH -->
+<section class="team lang-content" id="team-fr" data-lang="fr">
+    <div class="section-header fade-in">
+        <h2 class="section-title">Notre <span class="highlights">Équipe</span></h2>
+        <p class="section-subtitle">Des éducateurs passionnés façonnant la prochaine génération d'innovateurs</p>
+    </div>
+    <div class="team-grid">
+
+    <div class="team-card fade-in">
+        <div class="team-avatar">
+            <img src="photos/dr-karray.jpg" alt="Dr. Mohamed Karray">
+        </div>
+        <h3 class="team-name">Dr. Hedi Ezzeddine </h3>
+        <p class="team-role">Fondateur &amp; Directeur</p>
+        <p class="team-bio">Docteur en Mathématiques. Plus de 15 ans à façonner l'éducation STEM en Tunisie.</p>
+        <span class="team-badge">Mathématiques</span>
+    </div>
+
+    <div class="team-card fade-in">
+        <div class="team-avatar">
+            <img src="photos/sarra-rezgui.jpg" alt="Mme. Sarra Rezgui">
+        </div>
+        <h3 class="team-name">Mme. Sarra Rezgui</h3>
+        <p class="team-role">Directrice Technologie</p>
+        <p class="team-bio">Experte en IA &amp; Génie Logiciel. Ancienne tech lead dans une firme internationale.</p>
+        <span class="team-badge">IA &amp; Coding</span>
+    </div>
+
+    <div class="team-card fade-in">
+        <div class="team-avatar">
+            <img src="photos/amine-baraket.jpg" alt="M. Amine Baraket">
+        </div>
+        <h3 class="team-name">M. Amine Baraket</h3>
+        <p class="team-role">Responsable Sciences</p>
+        <p class="team-bio">Coach olympiades. Spécialiste en Physique, Chimie &amp; Biologie selon le programme tunisien.</p>
+        <span class="team-badge">STEM</span>
+    </div>
+
+    <div class="team-card fade-in">
+        <div class="team-avatar">
+            <img src="photos/leila-mansouri.jpg" alt="Mme. Leila Mansouri">
+        </div>
+        <h3 class="team-name">Mme. Leila Mansouri</h3>
+        <p class="team-role">Langues &amp; Humanités</p>
+        <p class="team-bio">Spécialiste en éducation bilingue intégrant le Français, l'Anglais &amp; l'Arabe dans toutes les disciplines.</p>
+        <span class="team-badge">Langues</span>
+    </div>
+
+</div>
+</section>
+ 
+<!-- ARABIC -->
+<section class="team lang-content" id="team-ar" data-lang="ar" dir="rtl">
+    <div class="section-header fade-in">
+        <h2 class="section-title">فريقنا <span class="highlights">التعليمي</span></h2>
+        <p class="section-subtitle">معلمون متحمسون يُشكّلون جيل المبتكرين القادم</p>
+    </div>
+    <div class="team-grid">
+ 
+        <div class="team-card fade-in">
+            <div class="team-avatar">م ك</div>
+            <h3 class="team-name">د. محمد قرّاي</h3>
+            <p class="team-role">المؤسس والمدير</p>
+            <p class="team-bio">دكتوراه في الرياضيات. أكثر من 15 سنة في بناء التعليم العلمي والتكنولوجي بتونس.</p>
+            <span class="team-badge">الرياضيات</span>
+        </div>
+ 
+        <div class="team-card fade-in">
+            <div class="team-avatar">س ر</div>
+            <h3 class="team-name">أ. سارة رزقي</h3>
+            <p class="team-role">مديرة التكنولوجيا</p>
+            <p class="team-bio">خبيرة في الذكاء الاصطناعي وهندسة البرمجيات. قائدة تقنية سابقة في شركة دولية.</p>
+            <span class="team-badge">ذكاء اصطناعي</span>
+        </div>
+ 
+        <div class="team-card fade-in">
+            <div class="team-avatar">أ ب</div>
+            <h3 class="team-name">أ. أمين بركات</h3>
+            <p class="team-role">رئيس قسم العلوم</p>
+            <p class="team-bio">مدرّب الأولمبياد. متخصص في الفيزياء والكيمياء والأحياء وفق البرنامج التونسي.</p>
+            <span class="team-badge">STEM</span>
+        </div>
+ 
+        <div class="team-card fade-in">
+            <div class="team-avatar">ل م</div>
+            <h3 class="team-name">أ. ليلى المنصوري</h3>
+            <p class="team-role">اللغات والإنسانيات</p>
+            <p class="team-bio">متخصصة في التعليم ثنائي اللغة بدمج العربية والفرنسية والإنجليزية في جميع المواد.</p>
+            <span class="team-badge">اللغات</span>
+        </div>
+ 
+    </div>
+</section>
+
+    <footer class="lang-content active" id="contact" data-lang="en">
+<div class="box-wrapper">
+
+  <img src="bluebanner.png" alt="Box" class="box-img">
+  <div class="box-content">
+    
+    <div class="contact-section">
+        <h1 class="heading">A new kind of school</h1>
+        <h2 class="subheading">Opening in September 2025<br>In Sfax, Route de la Médina, Km 1.5</h2>
+        <p class="description">Where mathematics meets imagination and becomes<br>the world is your classroom</p>
+        
+     
+        <button class="contact-btn">
+            <span>CONTACT US</span>
+        </button>
+        
+        <div class="contact-info">
+            <div>INFO@ISMATEDUCATION.COM</div>
+            <div>TEL/WHATSAPP: 56303666</div>
+        </div>
+        
+        <div class="icons">
+            <svg class="icon" fill="#ff5722" viewBox="0 0 24 24">
+                <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
+            </svg>
+            <svg class="icon" fill="#ff5722" viewBox="0 0 24 24">
+                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+            </svg>
+        </div>
+
+        <hr style="border: 1px solid rgba(255,255,255,0.2); margin: 50px 0;">
+        
+         
+    </div>
+  </div>
+  
+
+ 
+  <img src="fille.png" alt="Student" class="student-img">
+</div>
+
+</section>
+
+
+
+        
+    </footer>
+
+    <footer class="lang-content" id="contact-fr" data-lang="fr">
+              <div class="box-wrapper">
+
+  <img src="bluebanner.png" alt="Box" class="box-img">
+  <div class="box-content">
+    
+    <div class="contact-section">
+        <h1 class="heading">Une nouvelle sorte d'école</h1>
+        <h2 class="subheading">Ouverture en septembre 2025<br>A Sfax, Route de la Médina, Km 1,5</h2>
+        <p class="description">Là où les mathématiques rencontrent l'imagination et deviennent<br>Le monde est votre salle de classe</p>
+        
+   
+        <button class="contact-btn">
+            <span>Contactez-nous</span>
+        </button>
+        
+        <div class="contact-info">
+            <div>INFO@ISMATEDUCATION.COM</div>
+            <div>TEL/WHATSAPP: 56303666</div>
+        </div>
+        
+        <div class="icons">
+            <svg class="icon" fill="#ff5722" viewBox="0 0 24 24">
+                <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
+            </svg>
+            <svg class="icon" fill="#ff5722" viewBox="0 0 24 24">
+                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+            </svg>
+        </div>
+
+        <hr style="border: 1px solid rgba(255,255,255,0.2); margin: 50px 0;">
+        
+         
+    </div>
+  </div>
+  
+
+
+  <img src="fille.png" alt="Student" class="student-img">
+</div>
+
+</section>
+
+    </footer>
+
+    <footer class="lang-content" id="contact-ar" data-lang="ar" dir="rtl">
+         <div class="box-wrapper">
+
+  <img src="bluebanner.png" alt="Box" class="box-img">
+  <div class="box-content">
+    
+    <div class="contact-section">
+        <h1 class="heading">مدرسة من نوع جديد</h1>
+        <h2 class="subheading">الافتتاح في سبتمبر 2025<br>بصفاقس، طريق المحارة، كم 1.5</h2>
+        <p class="description">حيث تلتقي الرياضيات بالخيال ويصبح<br>العالم قاعة درسك</p>
+        
+ 
+        <button class="contact-btn">
+            <span>إتصلوا بنا - CONTACT US</span>
+        </button>
+        
+        <div class="contact-info">
+            <div>INFO@ISMATEDUCATION.COM</div>
+            <div>TEL/WHATSAPP: 56303666</div>
+        </div>
+        
+        <div class="icons">
+            <svg class="icon" fill="#ff5722" viewBox="0 0 24 24">
+                <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
+            </svg>
+            <svg class="icon" fill="#ff5722" viewBox="0 0 24 24">
+                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+            </svg>
+        </div>
+
+        <hr style="border: 1px solid rgba(255,255,255,0.2); margin: 50px 0;">
+        
+         
+    </div>
+  </div>
+  
+
+
+  <img src="fille.png" alt="Student" class="student-img">
+</div>
+
+</section>
+
+    </footer>
+
+    <script src="ismat_website_script.js"></script>
+</body>
+
+</html>
